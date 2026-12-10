@@ -64,8 +64,7 @@
 @section('content')
 
     <div class="welcome">
-        <h1>Selamat Datang di Snatch Studio!</h1>
-        <p>Berikut ringkasan aktivitas website kamu.</p>
+        <h1>Snatch Studio!</h1>
     </div>
 
     <div class="cards">
