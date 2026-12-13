@@ -5,15 +5,6 @@
 
 @section('content')
 
-    <div style="margin-bottom: 25px;">
-        <h1 style="font-size: 28px; margin-bottom: 8px;">
-            Edit Foto Galeri
-        </h1>
-        <p style="color: #777;">
-            Perbarui informasi koleksi foto Snatch Studio.
-        </p>
-    </div>
-
     <div class="content-box" style="max-width: 850px;">
 
         <h3 style="margin-bottom: 8px;">Informasi Foto</h3>

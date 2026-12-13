@@ -5,15 +5,6 @@
 
 @section('content')
 
-    <div class="content-box mb-4">
-        <h3 style="font-weight: bold; margin-bottom: 8px;">
-            Edit Paket Foto
-        </h3>
-
-        <p style="color: #777; margin-bottom: 0;">
-            Perbarui informasi paket foto Snatch Studio.
-        </p>
-    </div>
 
     <div class="content-box">
 

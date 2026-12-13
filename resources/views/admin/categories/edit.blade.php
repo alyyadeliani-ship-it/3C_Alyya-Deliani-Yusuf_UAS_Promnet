@@ -5,11 +5,6 @@
 
 @section('content')
 
-    <div class="content-box mb-4">
-        <h3>Edit Kategori</h3>
-        <p>Perbarui informasi kategori Snatch Studio.</p>
-    </div>
-
     <div class="content-box">
 
         <h4 style="margin-bottom: 25px;">Formulir Edit Kategori</h4>

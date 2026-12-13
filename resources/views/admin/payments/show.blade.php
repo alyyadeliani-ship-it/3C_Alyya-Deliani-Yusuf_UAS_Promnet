@@ -5,11 +5,6 @@
 
 @section('content')
 
-    <div class="content-box mb-4">
-        <h3>Detail Pembayaran</h3>
-        <p>Informasi lengkap pembayaran pelanggan Snatch Studio.</p>
-    </div>
-
     @if (session('success'))
         <div class="alert-success mb-3">
             {{ session('success') }}
